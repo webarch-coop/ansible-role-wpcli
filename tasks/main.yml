@@ -339,7 +339,7 @@
         (wpcli_installed | ansible.builtin.type_debug == "NoneType") or
         ((wpcli_installed != wpcli_required) and
         (wpcli_version != "nightly") and
-        (wpcli_required != "nightly")
+        (wpcli_required != "nightly") and
         (wpcli_installed is ansible.builtin.version('1.0.0', 'gt', version_type='semver')))
       tags:
         - molecule-idempotence-notest
