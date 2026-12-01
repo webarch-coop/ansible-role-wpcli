@@ -112,7 +112,7 @@ argument_specs:
       wpcli_version:
         type: str
         required: true
-        description: A version number for WP-CLI or latest for the latest version.
+        description: A version number for WP-CLI or latest for the latest version or nightly for the nightly version.
       wpcli_version_check:
         type: dict
         required: false
